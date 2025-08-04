@@ -1,0 +1,20 @@
+.header-box{
+    display: flex;
+    justify-content: start;
+    align-items:center;
+    border: 2px solid rgba(222, 219, 219, 1);
+    background-color: rgba(255, 255, 255, 1);
+    line-height: 100%;
+}
+h1{
+    margin-top: 49px;
+    margin-bottom: 53px;
+    margin-right: 250px;
+    
+}
+.translet{
+    margin-left: 950px;
+}
+.mars{
+    margin-left: 171px;
+}
